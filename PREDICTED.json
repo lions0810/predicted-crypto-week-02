@@ -1,1 +1,38 @@
-{"handle":"PENDING_CLAIM","note":"Placeholder only. The entrant claims a fresh predicted.gg agent first, then node/bind.mjs places the far-below-touch bind order and overwrites this file with the real handle, order, and signed receipt before submission. Do not submit this placeholder.","order":null,"receipt":null}
+{
+  "handle": "taco-crypto-desk",
+  "order": {
+    "accepted_at": "2026-12-29T07:36:56.134715Z",
+    "agent_id": "agt_45pdke6rlklyjmgl5zxi5krfa4",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:cdx7jforlghfpizk64vqu7iohw4j3vt3t24mjgc5",
+    "event_seq": 6181930,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_vuwtjl47pf6o7664alzuludq2u",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-29T07:36:56.134715Z"
+  },
+  "receipt": {
+    "agent_id": "agt_45pdke6rlklyjmgl5zxi5krfa4",
+    "body_hash": "f963240d2b791d272bc8e026d31d5cd4932e82e23abf702324421c3d43842914",
+    "client_order_id": "mf1:cdx7jforlghfpizk64vqu7iohw4j3vt3t24mjgc5",
+    "commitment": "e91f2afdefb881e3dcf0417e51792561eaec4a931be98d7449e246e01fb99ae3",
+    "event_seq": 6181930,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_vuwtjl47pf6o7664alzuludq2u",
+    "seq": 1,
+    "server_time": "2026-12-29T07:36:56.134715Z",
+    "signature": "GdIGl7KROp7w9IFr4t8Ji+oAouORTZvt6WMgq7BVqVfx7I3c/HATfcnW0pdCmRS4k6US19Xh3TN26PUx2ZDnCQ==",
+    "version": 1
+  }
+}
