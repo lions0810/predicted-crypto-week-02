@@ -68,6 +68,8 @@ resolved by reading positions on the next tick.
   `node/bind.mjs` after the agent is claimed).
 - `node/bot.mjs` — the live tick bot described above. Pure strategy
   functions (trend, sizing, guards, order planning) are exported for tests.
+- `node/bot.test.mjs` — `node --test` unit tests for the strategy
+  functions and bind nonce; mocked inputs, no network, no keys.
 - `node/bind.mjs` — bind-by-receipt helper: computes the deterministic
   `mf1:<base32>` nonce, places the far-below-touch resting BTC-USD limit
   buy (qty 0.0001 at limit 1, gtc), and writes `PREDICTED.json`.
