@@ -1,0 +1,1 @@
+{"handle":"PENDING_CLAIM","note":"Placeholder only. The entrant claims a fresh predicted.gg agent first, then node/bind.mjs places the far-below-touch bind order and overwrites this file with the real handle, order, and signed receipt before submission. Do not submit this placeholder.","order":null,"receipt":null}
